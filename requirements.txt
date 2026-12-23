@@ -446,7 +446,7 @@ sqlalchemy==2.1.4
     #   alembic
     #   mlflow
     #   p5-deployez-un-modele-de-machine-learning
-sqlparse==0.6.0
+sqlparse==0.6.1
     # via mlflow-skinny
 starlette==1.7.0
     # via
